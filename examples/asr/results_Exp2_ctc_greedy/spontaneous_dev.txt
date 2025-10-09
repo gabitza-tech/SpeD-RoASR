@@ -1,0 +1,15 @@
+6.42 3.0 spontaneous_dev.json ctc Exp2_e20 e20 
+6.42 2.94 spontaneous_dev.json ctc Exp2_e21 e21 
+6.4 2.94 spontaneous_dev.json ctc Exp2_e22 e22 
+6.24 2.89 spontaneous_dev.json ctc Exp2_e23 e23 
+6.37 2.92 spontaneous_dev.json ctc Exp2_e25 e25 
+6.2 2.89 spontaneous_dev.json ctc Exp2_e26 e26 
+6.14 2.87 spontaneous_dev.json ctc Exp2_e27 e27 
+6.15 2.84 spontaneous_dev.json ctc Exp2_e28 e28 
+6.13 2.86 spontaneous_dev.json ctc Exp2_e29 e29 
+6.2 2.86 spontaneous_dev.json ctc Exp2_e30 e30 
+5.96 2.79 spontaneous_dev.json ctc Exp2_e31 e31 
+6.0 2.78 spontaneous_dev.json ctc Exp2_e32 e32 
+6.06 2.82 spontaneous_dev.json ctc Exp2_e33 e33 
+5.95 2.77 spontaneous_dev.json ctc Exp2_e34 e34 
+5.98 2.78 spontaneous_dev.json ctc Exp2_e35 e35 

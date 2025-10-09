@@ -1,0 +1,24 @@
+version: "3.9"
+services:
+        nemo:
+                build: 
+                        context: .
+                        dockerfile: './docker_exp/Dockerfile'
+                image: 'nemo_latest' 
+                tty: true
+                shm_size: '128gb'
+                hostname: 'nemo-transcriber-latest'
+                container_name: 'nemo-transcriber-latest'
+                volumes:
+                  - '.:/app'
+                  - '/mnt/private-share/speechDatabases/:/mnt/private-share/speechDatabases/'
+                  - '/home/gpirlogeanu/git_repos/nemo_v2.3/examples/asr/train_dir/:/app/examples/asr/train_dir/'
+                deploy:
+                    resources:
+                        reservations:
+                                    devices:
+                                            - driver: nvidia
+                                              count: all
+                                              capabilities: [gpu]
+
+

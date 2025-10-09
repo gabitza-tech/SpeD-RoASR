@@ -1,0 +1,15 @@
+5.48 2.48 all_dev_data_clean.json ctc Exp2_e20 e20 
+5.5 2.44 all_dev_data_clean.json ctc Exp2_e21 e21 
+5.45 2.43 all_dev_data_clean.json ctc Exp2_e22 e22 
+5.31 2.38 all_dev_data_clean.json ctc Exp2_e23 e23 
+5.4 2.41 all_dev_data_clean.json ctc Exp2_e25 e25 
+5.25 2.37 all_dev_data_clean.json ctc Exp2_e26 e26 
+5.24 2.38 all_dev_data_clean.json ctc Exp2_e27 e27 
+5.21 2.34 all_dev_data_clean.json ctc Exp2_e28 e28 
+5.21 2.36 all_dev_data_clean.json ctc Exp2_e29 e29 
+5.25 2.36 all_dev_data_clean.json ctc Exp2_e30 e30 
+5.04 2.3 all_dev_data_clean.json ctc Exp2_e31 e31 
+5.06 2.28 all_dev_data_clean.json ctc Exp2_e32 e32 
+5.11 2.32 all_dev_data_clean.json ctc Exp2_e33 e33 
+5.02 2.28 all_dev_data_clean.json ctc Exp2_e34 e34 
+5.06 2.28 all_dev_data_clean.json ctc Exp2_e35 e35 

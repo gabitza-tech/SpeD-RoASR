@@ -1,0 +1,15 @@
+2.85 1.55 RSC_eval.json ctc Exp2_e20 e20 
+2.8 1.52 RSC_eval.json ctc Exp2_e21 e21 
+2.92 1.56 RSC_eval.json ctc Exp2_e22 e22 
+2.71 1.51 RSC_eval.json ctc Exp2_e23 e23 
+2.72 1.51 RSC_eval.json ctc Exp2_e25 e25 
+2.59 1.48 RSC_eval.json ctc Exp2_e26 e26 
+2.79 1.54 RSC_eval.json ctc Exp2_e27 e27 
+2.72 1.53 RSC_eval.json ctc Exp2_e28 e28 
+2.55 1.48 RSC_eval.json ctc Exp2_e29 e29 
+2.82 1.56 RSC_eval.json ctc Exp2_e30 e30 
+2.56 1.48 RSC_eval.json ctc Exp2_e31 e31 
+2.64 1.48 RSC_eval.json ctc Exp2_e32 e32 
+2.6 1.49 RSC_eval.json ctc Exp2_e33 e33 
+2.53 1.45 RSC_eval.json ctc Exp2_e34 e34 
+2.61 1.48 RSC_eval.json ctc Exp2_e35 e35 

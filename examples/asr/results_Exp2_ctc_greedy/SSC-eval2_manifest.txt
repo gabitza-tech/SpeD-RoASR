@@ -1,0 +1,15 @@
+14.89 9.89 SSC-eval2_manifest.json ctc Exp2_e20 e20 
+13.03 8.29 SSC-eval2_manifest.json ctc Exp2_e21 e21 
+13.42 8.82 SSC-eval2_manifest.json ctc Exp2_e22 e22 
+12.12 7.52 SSC-eval2_manifest.json ctc Exp2_e23 e23 
+12.95 8.27 SSC-eval2_manifest.json ctc Exp2_e25 e25 
+13.21 8.59 SSC-eval2_manifest.json ctc Exp2_e26 e26 
+13.11 8.54 SSC-eval2_manifest.json ctc Exp2_e27 e27 
+12.32 7.68 SSC-eval2_manifest.json ctc Exp2_e28 e28 
+12.16 7.68 SSC-eval2_manifest.json ctc Exp2_e29 e29 
+15.11 10.39 SSC-eval2_manifest.json ctc Exp2_e30 e30 
+12.72 8.2 SSC-eval2_manifest.json ctc Exp2_e31 e31 
+13.99 9.19 SSC-eval2_manifest.json ctc Exp2_e32 e32 
+13.9 9.2 SSC-eval2_manifest.json ctc Exp2_e33 e33 
+12.95 8.63 SSC-eval2_manifest.json ctc Exp2_e34 e34 
+13.61 9.17 SSC-eval2_manifest.json ctc Exp2_e35 e35 
