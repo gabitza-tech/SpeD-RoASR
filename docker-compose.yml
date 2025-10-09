@@ -7,8 +7,8 @@ services:
                 image: 'nemo_latest' 
                 tty: true
                 shm_size: '128gb'
-                hostname: 'nemo-transcriber-latest'
-                container_name: 'nemo-transcriber-latest'
+                hostname: 'nemo-transcriber-sped'
+                container_name: 'nemo-transcriber-sped'
                 volumes:
                   - '.:/app'
                   - '/mnt/private-share/speechDatabases/:/mnt/private-share/speechDatabases/'
