@@ -87,7 +87,15 @@ E.g.: to evaluate your own model with an N-gram model on the `SSC-eval1` dataset
 
 ```bash
 cd examples/asr
-python3 speech_to_text_eval.py dataset_manifest=../../manifests/SSC-eval1_manifest.json model_path=... output_filename=... decoder_type=ctc ctc_decoding.strategy=beam ctc_decoding.beam.kenlm_path=... ctc_decoding.beam.beam_alpha=... ctc_decoding.beam.beam_beta=... ctc_decoding.beam.beam_size=...
+python3 speech_to_text_eval.py dataset_manifest=../../manifests/SSC-eval1_manifest.json \
+model_path=... \
+output_filename=... \
+decoder_type=ctc \
+ctc_decoding.strategy=beam \
+ctc_decoding.beam.kenlm_path=... \
+ctc_decoding.beam.beam_alpha=... \
+ctc_decoding.beam.beam_beta=... \
+ctc_decoding.beam.beam_size=...
 ```
 ### Results 
 
