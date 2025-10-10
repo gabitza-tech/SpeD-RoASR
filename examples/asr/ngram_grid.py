@@ -2,16 +2,16 @@ import os
 import sys
 import subprocess
 
-manifests = ["train_dir/manifests/sped_manifests/longer20s_dev_set-clean.json"] #spontaneous_dev.json","train_dir/manifests/SSC-eval2_manifest.json","train_dir/manifests/CDEP_manifest_eval.json","train_dir/manifests/RSC_eval.json", "train_dir/manifests/SSC-eval1_manifest.json"]
+manifests = ["path/to/validation/manifest"] #spontaneous_dev.json","train_dir/manifests/SSC-eval2_manifest.json","train_dir/manifests/CDEP_manifest_eval.json","train_dir/manifests/RSC_eval.json", "train_dir/manifests/SSC-eval1_manifest.json"]
 
 out_dir = sys.argv[1] # results dir
 
-model_path = 'train_dir/models/sped_tdt_best10_epoch30-averaged.nemo' 
+model_path = '/path/to/model'
 decoding_strategy = "beam"
 decoder = 'ctc'
 beam_alpha = [0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.2]
 beam_beta = [3,2.5,2,1.5,1,0.5]
-ngram_lm = ['train_dir/models/news+bas_6gram_tokens-prune0135.bin']
+ngram_lm = ['/path/to/ngram/model']
 beam_size = [32,64]
 
 batch_size = 4
