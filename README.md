@@ -83,7 +83,20 @@ pip install "nemo_toolkit[multimodal]" # Optional
 This model was evaluated on 7 Romanian datasets, covering various domains and accents.
 The `manifests/` folder includes the exact annotation files used for these benchmarks, ensuring reproducible research.
 
-To evaluate your own model using our benchmark:
+E.g.: to evaluate your own model with an N-gram model on the `SSC-eval1` dataset:
+
+```bash
+cd examples/asr
+python3 speech_to_text_eval.py dataset_manifest=../../manifests/SSC-eval1_manifest.json model_path=... output_filename=... decoder_type=ctc ctc_decoding.strategy=beam ctc_decoding.beam.kenlm_path=... ctc_decoding.beam.beam_alpha=... ctc_decoding.beam.beam_beta=... ctc_decoding.beam.beam_size=...
+```
+### Results 
+
+| **Architecture**                | **Decoding**          | **RSC-eval** | **SSC-eval1** | **SSC-eval2** | **CDEP-eval** | **CV-21** | **Fleurs-RO** | **USPDATRO** | **RTFx**   |
+|----------------------------------|-----------------------|-------------:|-------------:|-------------:|-------------:|---------:|------------:|------------:|:---------:|
+| Parakeet Ro 110M TDT (ours)      | Greedy                | 2.16         | 9.08         | 10.85        | 4.20         | 3.57     | 10.61       | 24.08       | 126.15    |
+|                                  | ALSD                  | 2.05         | 8.64         | 10.88        | 4.17         | 3.38     | 10.16       | 24.30       | 66.63     |
+| Parakeet Ro 110M CTC (ours)      | Greedy                | 2.57         | 10.10        | 12.65        | 4.80         | 4.20     | 11.85       | 27.80       | **130.55**|
+|                                  | Beam Token N-gram     | **1.73**     | **8.12**     | **10.75**    | **3.92**     | **3.29** | **8.85**    | **23.40**   | 109.46    |
 
 ---
 ## Citation
@@ -100,13 +113,29 @@ If you use this repository, the pretrained models, or the provided manifests in 
 }
 ```
 
-Also consider citing the original NVIDIA NeMo framework:
+Also consider citing the original NVIDIA NeMo framework and KenLM:
 ```
 @article{kuchaiev2019nemo,
   title={NeMo: a toolkit for building AI applications using Neural Modules},
   author={Kuchaiev, Oleksii and Ginsburg, Boris and others},
   journal={arXiv preprint arXiv:1909.09577},
   year={2019}
+}
+
+@inproceedings{heafield-2011-kenlm,
+    title = "{K}en{LM}: Faster and Smaller Language Model Queries",
+    author = "Heafield, Kenneth",
+    editor = "Callison-Burch, Chris  and
+      Koehn, Philipp  and
+      Monz, Christof  and
+      Zaidan, Omar F.",
+    booktitle = "Proceedings of the Sixth Workshop on Statistical Machine Translation",
+    month = jul,
+    year = "2011",
+    address = "Edinburgh, Scotland",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/W11-2123/",
+    pages = "187--197"
 }
 ```
 
