@@ -34,8 +34,8 @@ This repository provides:
 
 ## 🤗 Hugging Face Models
 
-- **ASR Model:** [https://huggingface.co/username/asr-model](https://huggingface.co/gabrielpirlo/SpeD_ParakeetRo_110M_TDT-CTC)  
-- **N-gram Language Model:** [https://huggingface.co/username/ngram-model](https://huggingface.co/gabrielpirlo/SpeD-Ro_6gram-tokens-prune0135/tree/main)
+- **ASR Model:** [SpeD_ParakeetRo_110M_TDT-CTC](https://huggingface.co/gabrielpirlo/SpeD_ParakeetRo_110M_TDT-CTC)  
+- **N-gram Language Model:** [SpeD-Ro_6gram-tokens-prune0135](https://huggingface.co/gabrielpirlo/SpeD-Ro_6gram-tokens-prune0135)
 
 These models can be directly integrated with the pipeline in this repository.
 
