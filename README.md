@@ -34,8 +34,8 @@ This repository provides:
 
 ## 🤗 Hugging Face Models
 
-- **ASR Model:** [https://huggingface.co/username/asr-model](https://huggingface.co/username/asr-model)  
-- **N-gram Language Model:** [https://huggingface.co/username/ngram-model](https://huggingface.co/username/ngram-model)
+- **ASR Model:** [https://huggingface.co/username/asr-model](https://huggingface.co/gabrielpirlo/SpeD_ParakeetRo_110M_TDT-CTC)  
+- **N-gram Language Model:** [https://huggingface.co/username/ngram-model](https://huggingface.co/gabrielpirlo/SpeD-Ro_6gram-tokens-prune0135/tree/main)
 
 These models can be directly integrated with the pipeline in this repository.
 
@@ -87,7 +87,9 @@ E.g.: to evaluate your own model with an N-gram model on the `SSC-eval1` dataset
 
 ```bash
 cd examples/asr
-python3 speech_to_text_eval.py dataset_manifest=../../manifests/SSC-eval1_manifest.json \
+
+python3 speech_to_text_eval.py \
+dataset_manifest=../../manifests/SSC-eval1_manifest.json \
 model_path=... \
 output_filename=... \
 decoder_type=ctc \
