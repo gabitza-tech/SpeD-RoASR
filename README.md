@@ -2,9 +2,8 @@
 
 This repository contains the codebase and resources developed for the paper:
 
-> *Open Source State-Of-the-Art Solution for Romanian Speech Recognition*  
+> [*Open Source State-Of-the-Art Solution for Romanian Speech Recognition*](https://arxiv.org/abs/2511.03361)<br>
 > Presented at **SpeD 2025 – International Conference on Speech Technology and Human–Computer Dialogue**  
-> [https://arxiv.org/abs/dummy-link](https://arxiv.org/abs/dummy-link)
 
 This project is built on top of the [NVIDIA NeMo](https://github.com/NVIDIA/NeMo) framework (version 2.3.1) and focuses on **developing a Romanian Offline ASR model** based on the **FastConformer Hybrid TDT-CTC architecture**. We further enhance decoding with an **[external KenLM N-gram language model](https://github.com/kpu/kenlm)** for improved accuracy.
 
@@ -114,12 +113,14 @@ ctc_decoding.beam.beam_size=...
 If you use this repository, the pretrained models, or the provided manifests in your work, please cite:
 
 ```
-@inproceedings{yourname2025sped,
-  title={Title of the Paper Goes Here},
-  author={Your Name and Collaborators},
-  booktitle={International Conference on Speech Technology and Human–Computer Dialogue (SpeD)},
-  year={2025},
-  url={https://arxiv.org/abs/dummy-link}
+@misc{pirlogeanu2025opensourcestateoftheartsolution,
+      title={Open Source State-Of-the-Art Solution for Romanian Speech Recognition}, 
+      author={Gabriel Pirlogeanu and Alexandru-Lucian Georgescu and Horia Cucu},
+      year={2025},
+      eprint={2511.03361},
+      archivePrefix={arXiv},
+      primaryClass={eess.AS},
+      url={https://arxiv.org/abs/2511.03361}, 
 }
 ```
 
